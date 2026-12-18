@@ -40,7 +40,7 @@ Los diagramas completos (conceptual, componentes, despliegue, secuencias y flujo
 - `assets/` — recursos gráficos y diagramas del proyecto
 
 ## Integrantes y sus usuarios de GitHub
-- Manriquez Guerrero Ramón — `(pendiente)`
+- Manriquez Guerrero Ramón — `@Xyp1ce`
 - Ureta Armenta Carlos Ariel — `@Cybercomander`
 - Zepeda Avila Luis Carlos — `@LukasMoriarty`
 
