@@ -26,7 +26,7 @@ Desarrollar un sistema inteligente basado en Inteligencia Artificial que automat
 
 ## Integrantes y sus usuarios de GitHub
 - Manriquez Guerrero Ramón — `@usuario`
-- Ureta Armenta Carlos Ariel — `@usuario`
+- Ureta Armenta Carlos Ariel — `@Cybercomander`
 - Zepeda Avila Luis Carlos — `@LukasMoriarty`
 
 ## Enlace al prototipo de alta fidelidad
