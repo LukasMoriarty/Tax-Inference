@@ -224,3 +224,20 @@ __marimo__/
 
 # bendito seas ds_store
 .DS_Store
+
+# Node.js / React + Vite
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Variables de entorno y datos locales (Docker / MySQL)
+.env.*
+!.env.example
+mysql_data/
+*.sql.bak
