@@ -20,7 +20,7 @@ Desarrollar un sistema inteligente basado en Inteligencia Artificial que automat
 ## Stack tecnológico seleccionado
 - **Backend:** Python (API REST)
 - **Frontend:** Node.js (aplicación web responsiva)
-- **Infraestructura / datos (según diseño):** Docker, caché (Redis) y base de datos relacional
+- **Infraestructura / datos (según diseño):** Docker, caché (Redis) y base de datos relacional en MySQL
 
 ## Arquitectura del sistema
 
