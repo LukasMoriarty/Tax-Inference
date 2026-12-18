@@ -30,8 +30,6 @@ El frontend se comunica mediante HTTPS con la API REST en FastAPI, la cual separ
 
 ![Diagrama de componentes del sistema](assets/arquitectura-componentes.png)
 
-![](image.png)
-
 Los diagramas completos (conceptual, componentes, despliegue, secuencias y flujo de datos) se encuentran documentados dentro de `docs/`.
 
 ## Estructura del repositorio
